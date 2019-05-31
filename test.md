@@ -45,7 +45,7 @@ insert into sankey_testdata values
 ('西部地区',  '西北',     '新疆', 984),  
 ('西部地区',  '西南',     '云南', 611);  
 
-#####桑基图查询SQL示例:  
+##### 桑基图查询SQL示例:  
 SELECT  
   state as source,  
   address as target,  
