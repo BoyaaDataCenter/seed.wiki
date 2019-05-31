@@ -1,7 +1,7 @@
 
 ## 图形说明
 
-###1、桑基图使用规范  
+### 1、桑基图使用规范  
 桑基图源数据需可以将数据按照以下形式组合:  
 selet source, target ,value  from table  
 union all  
@@ -10,7 +10,7 @@ selet source, target ,value from table
 source, target 这两个字段别名已固定)  
 
 
-#####数据示例说明(以mysql为例):  
+##### 数据示例说明(以mysql为例):  
 
 CREATE TABLE `sankey_testdata` (  
   `state` varchar(20) ,  
@@ -62,7 +62,7 @@ GROUP BY address,province
 
 
 
-###2、地图使用规范   
+### 2、地图使用规范   
 地图源数据至少需要以下字段  
 经度  
 纬度  
@@ -78,7 +78,7 @@ GROUP BY address,province
 8-具体位置  
 
 
-#####数据示例说明(以mysql为例):  
+##### 数据示例说明(以mysql为例):  
 
 CREATE TABLE `map_testdata` (  
   `fdate` date,  
@@ -128,7 +128,7 @@ insert into map_testdata values
 
 
 
-#####地图查询SQL示例:  
+##### 地图查询SQL示例:  
 以下SQL中的{}表示变量,使用地图时  
 region_id,slat,elat,slng,elng,fpid均为必须参数  
 
